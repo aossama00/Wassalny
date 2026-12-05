@@ -1,4 +1,4 @@
-package com.wassalny.transport;
+package Wasallny.transport;
 
 import org.springframework.data.jpa.repository.EntityGraph;
 import org.springframework.data.jpa.repository.JpaRepository;

@@ -1,4 +1,4 @@
-package com.wassalny.transport;
+package Wasallny.transport;
 
 import java.math.BigDecimal;
 

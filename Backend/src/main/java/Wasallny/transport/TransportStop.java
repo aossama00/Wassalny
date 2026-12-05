@@ -1,4 +1,4 @@
-package com.wassalny.transport;
+package Wasallny.transport;
 
 import jakarta.persistence.*;
 import java.math.BigDecimal;

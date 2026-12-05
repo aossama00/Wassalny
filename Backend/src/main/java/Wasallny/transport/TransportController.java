@@ -1,9 +1,9 @@
-package com.wassalny.transport;
+package Wasallny.transport;
 
 import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
-import static com.wassalny.transport.TransportDtos.*;
+import static Wasallny.transport.TransportDtos.*;
 
 @RestController
 @RequestMapping("/api/v1")
